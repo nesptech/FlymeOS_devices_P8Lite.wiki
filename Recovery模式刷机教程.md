@@ -1,7 +1,7 @@
 此文档以华为P8lite为例简单介绍介绍如何在recovery下刷机。
 ## 一、将ROM包复制到SD卡根目录。（或手机内置存储根目录）
 ## 二、解锁Bootloader
-
+![bootloader](https://github.com/NESPTchnology/mFlyme6-devices-p8lite/images/huawei_bootloader.jpg)
 **如果你已解锁可跳过此步**
 ### １.申请解锁码（FOR HUAWEI）
 #### １.１申请条件：
@@ -18,6 +18,7 @@
 ## 三、刷入REC（TWRP）
 * 如果你已经在fastboot模式下，则此步可以跳过
 * 打开USB调试、保持唤醒状态（设置-开发人员选项，连续点击版本号即会出现“开发人员选项”）'或者在关机状态下连接电脑并按住电源键及音量下键进入Fastboot'
+![](https://github.ocm/NESPTchnology/Flyme6-devices-p8lite/images/huawei_bootloader.jpg)
 * 下载REC For P8Lite（ALE-TL00）：[http://pan.baidu.com/s/1dE0YVqp](http://pan.baidu.com/s/1dE0YVqp) 密码：vc6t
 * 解压zip包，运行“双击安装.bat”
 
