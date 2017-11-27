@@ -9,7 +9,7 @@
 * 你的华为云账号必须在你想要解锁的手机上使用满两周；
 * 你的同一个华为云账号一年只能申请两部机器的解锁码；
 #### １.２申请地址：
-[http://www.emui.com/cn/plugin/unlock](http://www.emui.com/cn/plugin/unlock)
+[https://www.emui.com/cn/plugin/unlock/index](https://www.emui.com/cn/plugin/unlock/index)
 ### 2.解锁Bootloader
 * 下载解锁工具：[http://pan.baidu.com/s/1dF1pE61](http://pan.baidu.com/s/1dF1pE61) 密码：pgqv
 * 先安装里面的驱动
