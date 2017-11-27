@@ -18,7 +18,7 @@
 ## 三、刷入REC（TWRP）
 * 如果你已经在fastboot模式下，则此步可以跳过
 * 打开USB调试、保持唤醒状态（设置-开发人员选项，连续点击版本号即会出现“开发人员选项”）'或者在关机状态下连接电脑并按住电源键及音量下键进入Fastboot'
-![](https://github.ocm/NESPTchnology/Flyme6-devices-p8lite/images/huawei_bootloader.jpg)
+![huawei_bootloader.jpg](https://github.ocm/NESPTchnology/Flyme6-devices-p8lite/images/huawei_bootloader.jpg)
 * 下载REC For P8Lite（ALE-TL00）：[http://pan.baidu.com/s/1dE0YVqp](http://pan.baidu.com/s/1dE0YVqp) 密码：vc6t
 * 解压zip包，运行“双击安装.bat”
 
