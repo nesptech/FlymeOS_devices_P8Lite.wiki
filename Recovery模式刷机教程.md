@@ -19,9 +19,9 @@
 * 打开USB调试、保持唤醒状态（设置-开发人员选项，连续点击版本号即会出现“开发人员选项”）`或者在关机状态下连接电脑并按住电源键及音量下键进入Fastboot`
 ![huawei_bootloader.jpg](https://github.ocm/NESPTchnology/Flyme6-devices-p8lite/images/huawei_bootloader.jpg)
 * 下载REC For P8Lite（ALE-TL00）：[http://pan.baidu.com/s/1dE0YVqp](http://pan.baidu.com/s/1dE0YVqp) 密码：vc6t
-* 解压zip包，运行==双击安装.bat==
+* 解压zip包，运行“双击安装.bat”
 * 输入`１并按回车`，进行安装TWRP。
-## 四、刷入ＲＯＭ
+## 四、刷入ROM
 * 彻底关机状态，音量上键、开机键同时按住然后出现华为标志后松手，自动进入recovery界面
 * 点击清除，滑动按钮选择清除
 * 后点击安装，选择ROM包，安装刷机包。**（如果你的刷机包是放在内置储存，你要点击选择存储器选择内置存储）**
