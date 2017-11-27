@@ -1,0 +1,26 @@
+## 一、将ROM包复制到SD卡根目录。（手机内置存储也可以）
+## 二、解锁Bootloader
+
+**如果你已解锁可跳过此步**
+### １.申请解锁码（FOR HUAWEI）
+#### １.１申请条件：
+* 有华为云帐号；
+* 你的华为云账号必须在你想要解锁的手机上使用满两周；
+* 你的同一个华为云账号一年只能申请两部机器的解锁码；
+#### １.２申请地址：
+[http://www.emui.com/cn/plugin/hwdownload/download](http://www.emui.com/cn/plugin/hwdownload/download)
+### 2.解锁Bootloader
+* 下载解锁工具：[http://pan.baidu.com/s/1dF1pE61](http://pan.baidu.com/s/1dF1pE61) 密码：pgqv
+* 先安装里面的驱动
+* 关机状态下连接电脑并按住电源键及音量下键出现华为logo时松开，这时手机进入Bootloader。如下图：
+* 运行华为一键解锁工具，进行解锁。
+## 三、刷入REC（TWRP）
+* 如果你已经在fastboot模式下，则此步可以跳过
+* 打开USB调试、保持唤醒状态（设置-开发人员选项，连续点击版本号即会出现“开发人员选项”）'或者在关机状态下连接电脑并按住电源键及音量下键进入Fastboot'
+* 下载REC For P8Lite（ALE-TL00）：[http://pan.baidu.com/s/1dE0YVqp](http://pan.baidu.com/s/1dE0YVqp) 密码：vc6t
+* 解压zip包，运行“双击安装.bat”
+
+## 四、刷入ＲＯＭ
+* 彻底关机状态，音量上键、开机键同时按住然后出现华为标志后松手，自动进入recovery界面
+* 点击清除，滑动按钮选择清除
+* 后点击安装，选择ROM包，安装刷机包。**（如果你的刷机包是放在内置储存，你要点击选择存储器选择内置存储）**
