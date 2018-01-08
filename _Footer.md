@@ -1,1 +1,1 @@
-@[NESP Technology](https:nesp.1g7.net) 2017-2018
+Copyright © 2017-2018 [NESP Technology](https:nesp.1g7.net) 
